@@ -1,6 +1,5 @@
 services:
   landing:
     build: .
-    env_file: .env
     ports:
       - "8080:80"
